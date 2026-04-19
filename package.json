@@ -1,0 +1,12 @@
+{
+  "name": "the-wimpy-kid-mistery",
+  "version": "1.0.0",
+  "description": "The Wimpy Kid Mystery - a browser-based interactive diary",
+  "scripts": {
+    "start": "npx serve . --open",
+    "dev": "npx live-server --open=index.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Wimpy Kid Mystery</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Comic Sans MS', 'Chalkboard SE', cursive;
+      background: #fffde7;
+      color: #333;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 2rem;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      color: #d32f2f;
+      text-shadow: 2px 2px 0 #ffcc02;
+      letter-spacing: 2px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #555;
+      margin-top: 0.5rem;
+    }
+
+    .diary-page {
+      background: white;
+      border: 2px solid #ccc;
+      border-radius: 4px;
+      max-width: 600px;
+      width: 100%;
+      padding: 2rem;
+      box-shadow: 4px 4px 12px rgba(0,0,0,0.15);
+      position: relative;
+      line-height: 2.2rem;
+      background-image: repeating-linear-gradient(
+        transparent,
+        transparent 31px,
+        #b3d4f5 31px,
+        #b3d4f5 32px
+      );
+    }
+
+    .diary-page::before {
+      content: '';
+      position: absolute;
+      left: 48px;
+      top: 0;
+      bottom: 0;
+      width: 2px;
+      background: #f48fb1;
+    }
+
+    .diary-page p {
+      padding-left: 60px;
+      font-size: 1rem;
+      color: #222;
+    }
+
+    .clue-box {
+      margin-top: 2rem;
+      background: #fff9c4;
+      border-left: 5px solid #f9a825;
+      padding: 1rem 1.5rem;
+      border-radius: 4px;
+      max-width: 600px;
+      width: 100%;
+    }
+
+    .clue-box h2 {
+      color: #f57f17;
+      margin-bottom: 0.5rem;
+    }
+
+    .clue-box ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .clue-box ul li::before {
+      content: '🔍 ';
+    }
+
+    .clue-box ul li {
+      margin: 0.4rem 0;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      margin-top: 2rem;
+      font-size: 0.8rem;
+      color: #999;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>The Wimpy Kid Mystery</h1>
+    <p>Greg Heffley's Diary &mdash; TOP SECRET</p>
+  </header>
+
+  <div class="diary-page">
+    <p>
+      Saturday<br><br>
+      OK, first of all, let me just say that this whole thing was
+      NOT my fault. I was just trying to find where Rodrick hid
+      my stuff, and one thing led to another...<br><br>
+      Now there's a mystery on our hands and somehow I'm the one
+      who has to solve it. Typical.
+    </p>
+  </div>
+
+  <div class="clue-box">
+    <h2>Clues So Far</h2>
+    <ul>
+      <li>A muddy footprint near the cheese</li>
+      <li>Rowley's missing journal</li>
+      <li>A crumpled note that says "MEET ME AT THE TREE"</li>
+      <li>Someone ate all the Halloween candy</li>
+    </ul>
+  </div>
+
+  <footer>&copy; 2026 The Wimpy Kid Mystery &mdash; All Rights Reserved</footer>
+</body>
+</html>
